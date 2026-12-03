@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9fe7ff">
+  <title>AeroSchema · db_test_7bb</title>
+  <meta name="description" content="Diccionario de datos y diagrama entidad-relación interactivo del respaldo db_test_7bb.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='35%25' cy='25%25'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='.35' stop-color='%2338bdf8'/%3E%3Cstop offset='.75' stop-color='%230284c7'/%3E%3Cstop offset='1' stop-color='%237ed957'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='29' fill='url(%23g)' stroke='white' stroke-width='2'/%3E%3Cellipse cx='32' cy='22' rx='14' ry='5' fill='white' opacity='.9'/%3E%3Cpath d='M18 22v20c0 3 6.3 5.5 14 5.5S46 45 46 42V22' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/dictionary.css">
+  <link rel="stylesheet" href="css/diagram.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <div class="atmosphere" aria-hidden="true">
+    <div class="aurora aurora-a"></div>
+    <div class="aurora aurora-b"></div>
+    <div class="aurora aurora-c"></div>
+    <div class="sun-haze"></div>
+    <div class="bokeh bokeh-a"></div>
+    <div class="bokeh bokeh-b"></div>
+    <div class="bokeh bokeh-c"></div>
+    <div class="bokeh bokeh-d"></div>
+    <div class="bubble bubble-a"></div>
+    <div class="bubble bubble-b"></div>
+    <div class="bubble bubble-c"></div>
+    <div class="bubble bubble-d"></div>
+    <div class="bubble bubble-e"></div>
+    <svg class="organic-lines" viewBox="0 0 1440 900" preserveAspectRatio="none" focusable="false">
+      <path d="M-40 720 C240 640 330 810 590 740 S1010 650 1480 760" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.4"/>
+      <path d="M-60 770 C210 690 360 850 640 790 S1080 700 1500 810" fill="none" stroke="rgba(126,217,87,.22)" stroke-width="1.2"/>
+      <path d="M-20 830 C280 760 420 900 700 840 S1120 760 1460 860" fill="none" stroke="rgba(0,168,232,.16)" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <header class="app-dock glass" role="banner">
+    <a class="brand" href="#" data-view-link="dictionary" aria-label="AeroSchema, ir al diccionario">
+      <span class="brand-orb" aria-hidden="true">
+        <span class="brand-shine"></span>
+        <svg viewBox="0 0 24 24" fill="none">
+          <ellipse cx="12" cy="6.1" rx="6.5" ry="2.6" fill="rgba(255,255,255,.95)"/>
+          <path d="M5.5 6.1v5.8c0 1.45 2.91 2.6 6.5 2.6s6.5-1.15 6.5-2.6V6.1" stroke="rgba(255,255,255,.95)" stroke-width="1.8"/>
+          <path d="M5.5 12v5.8c0 1.45 2.91 2.6 6.5 2.6s6.5-1.15 6.5-2.6V12" stroke="rgba(255,255,255,.95)" stroke-width="1.8"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Aero<span>Schema</span></span>
+        <span class="brand-sub">db_test_7bb</span>
+      </span>
+    </a>
+
+    <nav class="view-switch" role="tablist" aria-label="Vistas de la aplicación">
+      <span class="switch-glider" aria-hidden="true"></span>
+      <button class="switch-btn is-active" id="tab-dictionary" type="button" role="tab" aria-selected="true" aria-controls="dictionary-view" data-view="dictionary">
+        <span aria-hidden="true">📖</span> Diccionario
+      </button>
+      <button class="switch-btn" id="tab-diagram" type="button" role="tab" aria-selected="false" aria-controls="diagram-view" data-view="diagram">
+        <span aria-hidden="true">🕸️</span> Diagrama EER
+      </button>
+    </nav>
+
+    <div class="dock-meta">
+      <span class="db-chip" title="Base de datos analizada">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="db-chip-label">db_test_7bb</span>
+      </span>
+      <span class="records-chip" id="dock-records">92,259 registros</span>
+      <button class="icon-btn glass-btn" id="help-btn" type="button" aria-label="Ayuda y atajos" title="Ayuda y atajos">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.5 9a2.6 2.6 0 1 1 4.1 2.1c-.9.6-1.6 1.1-1.6 2.4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="17.3" r="1.15" fill="currentColor"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5" opacity=".55"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== DICTIONARY ============================== -->
+    <section id="dictionary-view" class="view dictionary-view" role="tabpanel" aria-labelledby="tab-dictionary">
+      <div class="page-shell">
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow glass-chip"><span class="eyebrow-dot" aria-hidden="true"></span> Análisis automático del respaldo <strong>db_test_7bb.sql</strong></span>
+            <h1>Tu base de datos,<br><span class="hero-gradient">en lenguaje humano.</span></h1>
+            <p class="hero-lead">Cada tabla y cada columna explicadas con claridad, sin perder ni un detalle técnico. Explora el diccionario y salta al diagrama cuando necesites ver cómo se conecta todo.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" type="button" data-view="diagram">
+                <span class="btn-icon" aria-hidden="true">🕸️</span> Explorar el diagrama
+                <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <a class="btn btn-ghost" href="#table-index">
+                <span aria-hidden="true">🔎</span> Ver las 25 tablas
+              </a>
+            </div>
+            <div class="hero-meta">
+              <span><strong id="hero-populated">7</strong> tablas con datos</span>
+              <span class="meta-separator" aria-hidden="true"></span>
+              <span><strong id="hero-relations">31</strong> conexiones</span>
+              <span class="meta-separator" aria-hidden="true"></span>
+              <span>Dump del <strong>16 nov 2026</strong></span>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="orb-halo"></div>
+            <div class="orb-ring orb-ring-a"></div>
+            <div class="orb-ring orb-ring-b"></div>
+            <div class="aero-orb">
+              <span class="orb-glint"></span>
+              <span class="orb-glint orb-glint-small"></span>
+              <span class="orb-core">
+                <span class="orb-number" id="orb-number">25</span>
+                <span class="orb-label">tablas</span>
+              </span>
+            </div>
+            <div class="orbit-chip orbit-chip-a">
+              <span class="orbit-icon">🗂️</span>
+              <span><strong id="orbit-records">92,259</strong><small>registros</small></span>
+            </div>
+            <div class="orbit-chip orbit-chip-b">
+              <span class="orbit-icon">🔗</span>
+              <span><strong id="orbit-relations">31</strong><small>relaciones</small></span>
+            </div>
+            <div class="orbit-chip orbit-chip-c">
+              <span class="orbit-icon">📊</span>
+              <span><strong id="orbit-columns">196</strong><small>columnas</small></span>
+            </div>
+            <div class="hero-spark hero-spark-a"></div>
+            <div class="hero-spark hero-spark-b"></div>
+            <div class="hero-spark hero-spark-c"></div>
+          </div>
+        </section>
+
+        <section class="stat-grid" aria-label="Resumen del esquema">
+          <article class="stat-card glass">
+            <span class="stat-icon stat-icon-blue" aria-hidden="true">🗄️</span>
+            <div class="stat-body">
+              <span class="stat-label">Tablas analizadas</span>
+              <strong class="stat-number" id="stat-tables">25</strong>
+              <span class="stat-foot"><span class="stat-dot green"></span> 7 con datos · 18 vacías</span>
+            </div>
+            <span class="stat-sparkline" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </article>
+          <article class="stat-card glass">
+            <span class="stat-icon stat-icon-green" aria-hidden="true">📈</span>
+            <div class="stat-body">
+              <span class="stat-label">Registros actuales</span>
+              <strong class="stat-number" id="stat-rows">92,259</strong>
+              <span class="stat-foot"><span class="stat-dot green"></span> Contados desde los INSERT</span>
+            </div>
+            <span class="stat-sparkline green" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </article>
+          <article class="stat-card glass">
+            <span class="stat-icon stat-icon-cyan" aria-hidden="true">🔗</span>
+            <div class="stat-body">
+              <span class="stat-label">Relaciones detectadas</span>
+              <strong class="stat-number" id="stat-relations">31</strong>
+              <span class="stat-foot"><span class="stat-dot blue"></span> 30 FK · 1 inferida</span>
+            </div>
+            <span class="stat-sparkline cyan" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </article>
+          <article class="stat-card glass">
+            <span class="stat-icon stat-icon-lime" aria-hidden="true">🧬</span>
+            <div class="stat-body">
+              <span class="stat-label">Columnas documentadas</span>
+              <strong class="stat-number" id="stat-columns">196</strong>
+              <span class="stat-foot"><span class="stat-dot lime"></span> Con tipo, reglas y ejemplo</span>
+            </div>
+            <span class="stat-sparkline lime" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </article>
+        </section>
+
+        <details class="insights glass" id="insights">
+          <summary>
+            <span class="insights-title"><span class="insights-orb" aria-hidden="true">✦</span> Hallazgos del análisis</span>
+            <span class="insights-chips">
+              <span class="mini-chip">7/25 tablas con datos</span>
+              <span class="mini-chip">1 relación inferida</span>
+              <span class="mini-chip">24 vistas · 72 triggers</span>
+            </span>
+            <span class="details-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="insight-grid" id="insight-grid"></div>
+        </details>
+
+        <section class="workspace" id="table-index">
+          <h2 class="sr-only">Fichas de las tablas</h2>
+          <aside class="index-panel glass" aria-label="Índice de tablas">
+            <div class="index-head">
+              <span class="index-kicker">Índice del esquema</span>
+              <span class="index-total" id="index-total">25 tablas</span>
+            </div>
+            <div class="index-scroll" id="index-groups"></div>
+            <details class="index-legend">
+              <summary>Leyenda de insignias <span aria-hidden="true">＋</span></summary>
+              <div class="legend-list">
+                <span><b class="tag tag-pk">PK</b> Llave primaria</span>
+                <span><b class="tag tag-fk">FK</b> Llave foránea</span>
+                <span><b class="tag tag-uq">UQ</b> Valor único</span>
+                <span><b class="tag tag-nn">NN</b> Obligatorio</span>
+                <span><b class="tag tag-ai">AI</b> Auto-incremental</span>
+              </div>
+            </details>
+          </aside>
+
+          <div class="dictionary-main">
+            <div class="toolbar glass" id="dictionary-toolbar">
+              <label class="search-box" for="dict-search">
+                <span class="search-lens" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.3" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 4.2 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
+                <input id="dict-search" type="search" placeholder="Buscar tabla, columna, tipo o concepto…" autocomplete="off" spellcheck="false">
+                <kbd class="search-kbd" aria-hidden="true">/</kbd>
+                <button class="search-clear" id="dict-clear" type="button" aria-label="Limpiar búsqueda" hidden>×</button>
+              </label>
+              <div class="filter-chips" id="domain-filters" role="group" aria-label="Filtrar por área de negocio"></div>
+              <div class="toolbar-foot">
+                <span id="dict-result-count" aria-live="polite">25 tablas · 196 columnas</span>
+                <span class="toolbar-hint">Haz clic en una tabla para ver su ficha</span>
+              </div>
+            </div>
+
+            <div class="table-list" id="table-list"></div>
+            <div class="empty-state glass" id="dict-empty" hidden>
+              <span class="empty-orb" aria-hidden="true">🫧</span>
+              <h2>No encontramos coincidencias</h2>
+              <p>Prueba con otro nombre de tabla, una columna o un concepto como “pago”, “envío” o “usuario”.</p>
+              <button class="btn btn-primary" type="button" id="empty-reset">Limpiar filtros</button>
+            </div>
+          </div>
+        </section>
+
+        <footer class="page-footer glass">
+          <div class="footer-left">
+            <span class="footer-orb" aria-hidden="true"></span>
+            <span><strong>AeroSchema</strong> · lectura amable de <code>db_test_7bb.sql</code></span>
+          </div>
+          <div class="footer-meta">
+            <span>InnoDB · utf8mb4</span>
+            <span aria-hidden="true">·</span>
+            <span>24 vistas</span>
+            <span aria-hidden="true">·</span>
+            <span>72 triggers</span>
+            <span aria-hidden="true">·</span>
+            <span>6 procedimientos</span>
+            <span aria-hidden="true">·</span>
+            <span>5 funciones</span>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ============================== DIAGRAM ============================== -->
+    <section id="diagram-view" class="view diagram-view" role="tabpanel" aria-labelledby="tab-diagram" hidden>
+      <div class="diagram-shell">
+        <div class="diagram-canvas" id="diagram-canvas" aria-label="Lienzo interactivo del modelo entidad-relación">
+          <div class="canvas-sky" aria-hidden="true"></div>
+          <div class="canvas-grid" aria-hidden="true"></div>
+
+          <div class="world" id="world">
+            <svg class="edges-layer" id="edges-layer" aria-hidden="true">
+              <g id="lane-labels"></g>
+              <g id="edges"></g>
+            </svg>
+            <div class="node-layer" id="node-layer"></div>
+          </div>
+
+          <div class="diagram-topbar">
+            <div class="entity-search glass" id="entity-search-wrap">
+              <span class="search-lens" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.3" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 4.2 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              <input id="entity-search" type="search" placeholder="Buscar entidad o campo en el diagrama…" autocomplete="off" spellcheck="false" aria-label="Buscar entidad o campo en el diagrama" aria-controls="entity-results">
+              <kbd class="search-kbd" aria-hidden="true">/</kbd>
+              <div class="entity-results" id="entity-results" role="listbox" hidden></div>
+            </div>
+            <button class="toolbar-btn glass" id="drawer-toggle" type="button" aria-expanded="false" aria-controls="tables-drawer" title="Listado de tablas">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+              <span>Tablas</span>
+            </button>
+            <div class="diagram-counts glass" aria-hidden="true">
+              <span><strong>25</strong> tablas</span>
+              <span><strong>31</strong> conexiones</span>
+            </div>
+          </div>
+
+          <aside class="tables-drawer glass" id="tables-drawer" aria-label="Listado de entidades" hidden>
+            <div class="drawer-head">
+              <div>
+                <span class="drawer-kicker">Entidades</span>
+                <h2>Las 25 tablas</h2>
+              </div>
+              <button class="icon-btn small" id="drawer-close" type="button" aria-label="Cerrar listado">×</button>
+            </div>
+            <div class="drawer-scroll" id="drawer-list"></div>
+          </aside>
+
+          <div class="zoom-controls glass" aria-label="Controles del lienzo">
+            <button class="canvas-btn" type="button" id="zoom-in" aria-label="Acercar" title="Acercar (rueda del ratón)">＋</button>
+            <span class="zoom-level" id="zoom-level">100%</span>
+            <button class="canvas-btn" type="button" id="zoom-out" aria-label="Alejar" title="Alejar">−</button>
+            <span class="control-divider" aria-hidden="true"></span>
+            <button class="canvas-btn" type="button" id="fit-view" aria-label="Centrar toda la vista" title="Centrar toda la vista">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 4H5a1 1 0 0 0-1 1v4M15 4h4a1 1 0 0 1 1 1v4M9 20H5a1 1 0 0 1-1-1v-4M15 20h4a1 1 0 0 0 1-1v-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </button>
+            <button class="canvas-btn" type="button" id="auto-layout" aria-label="Auto-ordenar tablas" title="Auto-ordenar por áreas">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.2" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="4" width="6" height="6" rx="1.2" stroke="currentColor" stroke-width="1.7"/><rect x="9" y="14" width="6" height="6" rx="1.2" stroke="currentColor" stroke-width="1.7"/><path d="M7 10v2h10v-2M12 12v2" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+            <span class="control-divider" aria-hidden="true"></span>
+            <button class="canvas-btn" type="button" id="expand-all" aria-label="Expandir todos los campos" title="Expandir todos los campos">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 10l4 4 4-4M5 5l7-2 7 2M5 19l7 2 7-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="canvas-btn" type="button" id="collapse-all" aria-label="Colapsar todos los campos" title="Colapsar todos los campos">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 14l4-4 4 4M5 5l7-2 7 2M5 19l7 2 7-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+
+          <div class="canvas-legend glass" id="canvas-legend">
+            <div class="legend-head">
+              <span>Leyenda</span>
+              <button class="legend-toggle" type="button" id="legend-toggle" aria-label="Mostrar u ocultar leyenda" aria-expanded="true">−</button>
+            </div>
+            <div class="legend-body">
+              <span><b class="tag tag-pk">PK</b> Llave primaria</span>
+              <span><b class="tag tag-fk">FK</b> Llave foránea</span>
+              <span><b class="tag tag-uq">UQ</b> Única</span>
+              <span><b class="tag tag-nn">NN</b> Obligatoria</span>
+              <span class="legend-cardinality"><span class="legend-one">│</span> Uno</span>
+              <span class="legend-cardinality"><span class="legend-crow">⋔</span> Muchos</span>
+              <span class="legend-dash"><i></i> Relación inferida</span>
+            </div>
+          </div>
+
+          <div class="minimap glass">
+            <div class="minimap-head"><span>Vista general</span><span id="minimap-hint">clic para navegar</span></div>
+            <canvas id="minimap" width="210" height="132" aria-label="Minimapa del diagrama"></canvas>
+          </div>
+
+          <div class="canvas-hint glass" id="canvas-hint">
+            <span class="hint-grip" aria-hidden="true">⠿</span>
+            Arrastra las tablas · rueda para zoom · fondo para mover el lienzo
+          </div>
+
+          <div class="relation-popover glass" id="relation-popover" role="dialog" aria-modal="false" aria-label="Detalle de la relación" hidden>
+            <button class="popover-close" type="button" id="popover-close" aria-label="Cerrar detalle">×</button>
+            <span class="popover-kicker">Relación</span>
+            <h3 id="popover-title">—</h3>
+            <p id="popover-description"></p>
+            <div class="popover-meta" id="popover-meta"></div>
+            <div class="popover-actions">
+              <button class="btn btn-small btn-primary" type="button" id="popover-dictionary">Ver en el diccionario</button>
+            </div>
+          </div>
+
+          <div class="diagram-status glass" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="diagram-status-text">Diagrama listo · 25 entidades</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Help dialog -->
+  <div class="modal-backdrop" id="help-modal" hidden>
+    <div class="help-dialog glass" role="dialog" aria-modal="true" aria-labelledby="help-title">
+      <button class="modal-close" type="button" id="help-close" aria-label="Cerrar ayuda">×</button>
+      <span class="help-kicker">Guía rápida</span>
+      <h2 id="help-title">Dos vistas, una misma historia</h2>
+      <p class="help-lead">El diccionario explica el significado; el diagrama muestra las conexiones. Todo está sincronizado para que puedas saltar de una vista a la otra sin perder el contexto.</p>
+      <div class="help-grid">
+        <article>
+          <span class="help-icon" aria-hidden="true">📖</span>
+          <h3>Diccionario de datos</h3>
+          <p>Busca por nombre, tipo o concepto. Abre una tabla para leer el significado funcional de cada columna, sus reglas y sus relaciones en lenguaje natural.</p>
+        </article>
+        <article>
+          <span class="help-icon" aria-hidden="true">🕸️</span>
+          <h3>Diagrama EER</h3>
+          <p>Arrastra las ventanas, usa la rueda para acercar y el fondo para desplazarte. Las líneas muestran cardinalidades con pata de gallo.</p>
+        </article>
+        <article>
+          <span class="help-icon" aria-hidden="true">🔗</span>
+          <h3>Sincronización</h3>
+          <p>“Ver en el diagrama” centra y ilumina la entidad o relación. Los botones de cada ventana te devuelven a su ficha completa.</p>
+        </article>
+        <article>
+          <span class="help-icon" aria-hidden="true">⌨️</span>
+          <h3>Atajos</h3>
+          <p><kbd>/</kbd> enfoca el buscador · <kbd>Esc</kbd> cierra o limpia · rueda = zoom · arrastrar fondo = mover · clic en línea = detalle.</p>
+        </article>
+      </div>
+      <div class="help-foot">
+        <span>Base analizada: <strong>db_test_7bb</strong></span>
+        <span>25 tablas · 31 relaciones · 92,259 registros</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="true"></div>
+  <div class="sr-only" id="sr-live" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript glass">AeroSchema necesita JavaScript para renderizar el diccionario y el diagrama.</div>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/dictionary.js"></script>
+  <script src="js/diagram.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
