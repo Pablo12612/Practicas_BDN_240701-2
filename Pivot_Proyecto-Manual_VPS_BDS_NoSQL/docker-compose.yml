@@ -1,0 +1,55 @@
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: ${PROJECT_NAME}_mongodb
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_ROOT_USER}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASS}
+      MONGO_INITDB_DATABASE: ${MONGO_DB}
+    ports:
+      - "${MONGO_PORT}:27017"
+    volumes:
+      - mongo_data:/data/db
+      - ./mongodb:/docker-entrypoint-initdb.d:ro
+    networks:
+      - pivot_net
+
+  mongo-express:
+    image: mongo-express:latest
+    container_name: ${PROJECT_NAME}_mongo_express
+    restart: unless-stopped
+    environment:
+      ME_CONFIG_MONGODB_ADMINUSERNAME: ${MONGO_ROOT_USER}
+      ME_CONFIG_MONGODB_ADMINPASSWORD: ${MONGO_ROOT_PASS}
+      ME_CONFIG_MONGODB_URL: mongodb://${MONGO_ROOT_USER}:${MONGO_ROOT_PASS}@mongodb:27017/
+      ME_CONFIG_BASICAUTH_USERNAME: ${MEXPRESS_USER}
+      ME_CONFIG_BASICAUTH_PASSWORD: ${MEXPRESS_PASS}
+    ports:
+      - "${MEXPRESS_PORT}:8081"
+    depends_on:
+      - mongodb
+    networks:
+      - pivot_net
+
+  graphql:
+    build: ./graphql
+    container_name: ${PROJECT_NAME}_graphql
+    restart: unless-stopped
+    environment:
+      PORT: 4000
+      MONGO_URI: mongodb://${MONGO_ROOT_USER}:${MONGO_ROOT_PASS}@mongodb:27017/${MONGO_DB}?authSource=admin
+      MONGO_DB: ${MONGO_DB}
+    ports:
+      - "${GRAPHQL_PORT}:4000"
+    depends_on:
+      - mongodb
+    networks:
+      - pivot_net
+
+volumes:
+  mongo_data:
+
+networks:
+  pivot_net:
+    driver: bridge
