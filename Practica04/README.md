@@ -113,3 +113,6 @@ SELECT * FROM vw_practica04_caso_5;
 
 -- Auditoría consolidada de toda la práctica
 SELECT * FROM vw_practica04_resumen_general;
+
+-- Enlace de git pages
+https://pablo12612.github.io/Practicas_BDN_240701-2/Practica04/
