@@ -53,6 +53,13 @@ Ejecutada mediante conexiones remotas independientes utilizando cuentas con priv
 
 ---
 
+### Enlace de git pages
+https://pablo12612.github.io/Practicas_BDN_240701-2/Practica03/
+
+---
+
+
+
 ## Respaldos, Documentación y Control de Versiones
 
 * **Respaldos Progresivos:** Generación de dumps SQL identificados por fecha y secuencia al cierre de cada sesión, preservando estructura, datos, triggers, vistas, rutinas y scripts de privilegios[cite: 11, 12].
