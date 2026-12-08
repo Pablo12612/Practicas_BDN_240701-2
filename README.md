@@ -14,8 +14,7 @@ Evidencias, programa oficial y línea del tiempo interactiva correspondientes a 
 
 Puedes visualizar la línea del tiempo web directamente en el siguiente enlace de GitHub Pages:
 
-https://pablo12612.github.io/Practicas_BDN_240701-2/CONGRESO%202NEXT%20UTXJ%202026/index.html
----
+https://pablo12612.github.io/Practicas_BDN_240701-2/CONGRESO%202NEXT%20UTXJ%202026/Mi_linea_del_tiempo_NEXT_2026_Pablo_Martinez_Gaspar.html---
 
 ## 📂 Estructura del Directorio
 
